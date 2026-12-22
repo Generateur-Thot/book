@@ -8,8 +8,10 @@ Le document propose une démarche pour concevoir un générateur de solutions ad
 
 - [Télécharger ou consulter le PDF](Maitrisez_votre_SI_V0.9.48.pdf)
 
-Le fichier courant fait 761 pages. Il s’agit d’une ébauche de travail dont la version, le sommaire et les illustrations peuvent encore évoluer.
 
+Le fichier courant contient plus de 700 pages.
+
+**Il s’agit d’une ébauche de travail** dont la version, le sommaire et les illustrations peuvent encore évoluer.
 ## À qui s’adresse cet ouvrage ?
 
 Cet ouvrage s’adresse notamment aux dirigeants, responsables de systèmes d’information, architectes, développeurs, responsables métiers et décideurs impliqués dans l’évolution du patrimoine numérique d’une organisation.
