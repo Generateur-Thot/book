@@ -144,6 +144,5 @@ Le texte complet de la licence est disponible sur le site de Creative Commons. L
 
 L'ambition de cette réflexion est d'ouvrir des pistes pour permettre aux organisations de mieux comprendre, maîtriser et faire évoluer leur système d'information, en développant leur capacité à produire leurs propres solutions.
 
-Elle s'appuie sur une expérience professionnelle de 42 années dans les domaines du notariat et de l'informatique. Formalisée à l'occasion du départ à la retraite, elle demeure à ce stade en cours de maturation et de validation.
+Elle s'appuie sur une expérience professionnelle de plusieurs années dans les domaines du notariat et de l'informatique. Formalisée à l'occasion d'un départ à la retraite, elle demeure à ce stade en cours de maturation et de validation.
 
-**Une réflexion issue de l'expérience, formalisée après 42 années de carrière et encore en cours de maturation et de validation.**
