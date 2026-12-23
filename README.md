@@ -113,7 +113,7 @@ Les copies et les *forks* du dépôt sont compatibles avec l'objectif de diffusi
 
 Le document est mis à disposition librement au format PDF :
 
-**[Maîtrisez votre SI – Créer votre propre générateur (PDF)](Maitrisez_votre_SI.pdf)**
+**[Maîtrisez votre SI – Créer votre propre générateur (PDF)](Maitrisez-votre-SI.pdf)**
 
 Le nom du fichier est volontairement générique. Le numéro de révision éventuellement affiché dans le document est géré par le processus de rédaction et de révision ; il ne constitue pas nécessairement une version logicielle ni un numéro de publication associé au nom du fichier.
 
