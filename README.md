@@ -23,11 +23,11 @@ Le générateur n'est pas présenté comme une solution universelle ou comme un 
 
 ## Origine de la réflexion
 
-Cette étude est issue de **42 années de carrière professionnelle dans les domaines du notariat et de l'informatique**.
+Cette étude est issue de 42 années de carrière professionnelle dans les domaines du notariat et de l'informatique.
 
 Cette expérience, à la croisée de deux univers exigeants, a permis d'observer les relations entre les besoins métiers, les organisations, les pratiques professionnelles et les systèmes informatiques qui les accompagnent.
 
-La rédaction de cette réflexion a été entreprise à l'occasion du départ à la retraite, afin de prendre du recul sur cette expérience, d'en structurer certains enseignements et d'explorer des pistes d'évolution.
+La rédaction de cette réflexion a été entreprise à l'occasion du départ en retraite, afin de prendre du recul sur cette expérience, d'en structurer certains enseignements et d'explorer des pistes d'évolution.
 
 Il ne s'agit donc pas de proposer une méthode universelle élaborée indépendamment du terrain, mais de formaliser une réflexion nourrie par une longue pratique professionnelle.
 
@@ -80,7 +80,7 @@ Il s'agit avant tout d'une réflexion sur une démarche et sur les conditions pe
 
 Cette réflexion a vocation à dépasser le cadre d'une simple publication documentaire.
 
-Elle pourra notamment servir de support à des conférences, des présentations et des actions de formation destinées aux dirigeants, responsables de systèmes d'information, architectes, développeurs et acteurs métiers.
+Elle pourrait notamment servir de support à des conférences, des présentations et des actions de formation destinées aux dirigeants, responsables de systèmes d'information, architectes, développeurs, étudiants et acteurs métiers.
 
 Plusieurs angles peuvent être envisagés en fonction des publics concernés :
 
@@ -90,7 +90,7 @@ Plusieurs angles peuvent être envisagés en fonction des publics concernés :
 
 Les contenus et les modalités pourront être adaptés aux attentes des organisations et aux problématiques rencontrées sur le terrain. Des collaborations avec les Chambres de commerce et d'industrie (CCI), les organismes de formation et les acteurs de l'écosystème numérique pourront être envisagées.
 
-Cette perspective n'implique pas la commercialisation du générateur ou de son environnement technique. Le document a d'abord vocation à partager une réflexion et à favoriser les échanges autour de ces sujets.
+Cette perspective n'implique pas la commercialisation du générateur ou de son environnement technique. La seule vocation de ce document vise à partager une réflexion et favoriser les échanges autour des sujets abordés.
 
 ## Organisation du dépôt GitHub
 
@@ -98,9 +98,9 @@ Ce dépôt a pour objet principal d'héberger et de diffuser le document de réf
 
 **Il ne constitue pas un dépôt de distribution du générateur.**
 
-Le générateur lui-même, sa bibliothèque partagée et les éléments de l'environnement de développement associés restent dans un environnement de travail distinct et ne sont pas destinés à être publiés dans ce dépôt.
+Le générateur lui-même, sa bibliothèque partagée et les éléments de l'environnement de développement associés restent dans un environnement de travail distinct et ne sont donc pas destinés à être publiés dans ce dépôt.
 
-Quelques exemples rudimentaires pourront éventuellement être ajoutés, notamment un *boilerplate* illustrant la création d'un nouveau projet. Ces éléments auront une vocation exclusivement pédagogique et illustrative :
+Quelques exemples rudimentaires pourront être ponctuellement ajoutés, notamment un *boilerplate* illustrant la création d'un nouveau projet. Toutefois, ces éléments n'auront qu'une vocation exclusivement pédagogique et illustrative, ainsie :
 
 - ils ne constituent pas une distribution du générateur ;
 - ils ne donnent pas accès à la bibliothèque partagée ;
@@ -115,7 +115,7 @@ Le document est mis à disposition librement au format PDF :
 
 **[Maîtrisez votre SI – Créer votre propre générateur (PDF)](Maitrisez-votre-SI.pdf)**
 
-Le nom du fichier est volontairement générique. Le numéro de révision éventuellement affiché dans le document est géré par le processus de rédaction et de révision ; il ne constitue pas nécessairement une version logicielle ni un numéro de publication associé au nom du fichier.
+Le nom du fichier est volontairement générique. Le numéro de révision éventuellement affiché dans le document, géré par le processus de rédaction et de révision, ne constitue pas nécessairement une version logicielle ni un numéro de publication associé au nom du fichier.
 
 ## Statut du document
 
