@@ -29,7 +29,17 @@ Cet ouvrage propose une réflexion approfondie sur la maîtrise des systèmes d�
 
 Son fil conducteur est le **générateur agnostique** : non pas un simple outil de génération de code, ni un produit universel à acquérir, mais un principe d’architecture et d’organisation permettant de transformer des descriptions structurées de besoins et de composants en réalisations adaptées à différentes technologies.
 
-L’enjeu est de préserver la maîtrise des éléments qui donnent sa cohérence au système d’information : les besoins, les règles métier, les descriptions, les composants, les validations, les connaissances et les choix d’évolution. Les technologies et leurs implémentations peuvent changer sans que l’entreprise ait à reconstruire à chaque fois toute la connaissance qui fonde ses solutions.
+L’enjeu est de préserver la maîtrise des éléments qui donnent sa cohérence au système d’information :
+
+- les besoins,
+- les règles métier,
+- les descriptions,
+- les composants,
+- les validations,
+- les connaissances,
+- les choix d’évolution.
+
+Les technologies et leurs implémentations peuvent changer sans que l’entreprise ait à reconstruire à chaque fois toute la connaissance qui fonde ses solutions.
 
 La démarche présentée s’appuie sur une expérience professionnelle de longue durée dans les domaines du notariat et de l’informatique. Elle est nourrie d’exemples, de retours d’expérience, de développements techniques et de réflexions sur les conditions concrètes de mise en œuvre.
 
@@ -130,7 +140,7 @@ Les annexes prolongent les chapitres par des éléments consultables et adaptabl
 - bibliographie et ressources techniques ;
 - étude de cas transversale autour de l’audit et de l’amélioration d’un générateur produisant un script PHP.
 
-Les exemples et supports ont une vocation illustrative et méthodologique. Ils ne constituent pas une architecture universelle, une certification, ni des prescriptions à appliquer sans examen du contexte.
+Les exemples et supports ont une vocation illustrative et méthodologique. Ils ne constituent pas une architecture universelle, ni une certification et encore moins des prescriptions devant être appliquées sans examen du contexte propre à chaque entreprise.
 
 ## À qui s’adresse cet ouvrage ?
 
